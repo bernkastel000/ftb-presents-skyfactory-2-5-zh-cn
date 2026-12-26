@@ -47,8 +47,6 @@
 
 [![FTB Presents SkyFactory 2.5 - 简体中文汉化 · 截图 7](./07-last.png)](./07-last.png)
 
-[![FTB Presents SkyFactory 2.5 - 简体中文汉化 · 截图 8](./08-nei.png)](./08-nei.png)
-
 [![FTB Presents SkyFactory 2.5 - 简体中文汉化 · 截图 9](./09-gallery-achievements-4.png)](./09-gallery-achievements-4.png)
 
 [![FTB Presents SkyFactory 2.5 - 简体中文汉化 · 截图 10](./10-gallery-infused-obsidian.png)](./10-gallery-infused-obsidian.png)
